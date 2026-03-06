@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ФИЛЬМЫ</title>
+
+    <link rel="icon" href="films-icon.png" type="image/png">
+
+    <link rel="stylesheet" href="styles/reset.css">
+    <link rel="stylesheet" href="styles/styles.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Arimo:ital@0;1&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <header class="header">
+        <div class="blocks">
+            <div class="list-of-films">СПИСОК ФИЛЬМОВ</div>
+            <div class="year">2026</div>
+        </div>
+
+        <p style="font-size: 120px; text-align: center; margin-top: 20px">Посмотреть</p>
+
+    </header>
+
+    <main>
+        <section class="grey-block">
+            <div class="films-container">
+                <div class="film-add">
+                    <input class="js-input-film input-film" maxlength="40" placeholder="Добавить фильм" type="text">
+                    <button class="js-add-button add-button">
+                        <img class="add-logo" src="assets/buttonadd.png" alt="">
+                    </button>
+                </div>
+
+                <ul class="js-films__list films__list">
+
+                </ul>
+
+                <div class="pagination-container"></div>
+
+            </div>
+
+        </section>
+    </main>
+
+    <script src="index.js"></script>
+</body>
+
+</html>

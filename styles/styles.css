@@ -1,0 +1,160 @@
+body {
+    background-color: black;
+    color: #F3F6F9;
+    font-family: 'Arimo', sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.blocks { 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.list-of-films {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -0.04em;
+    margin-top: 80px;
+    background-color: #6532F8;
+    border-radius: 200px;
+    padding: 10px 23px;
+    /* width: 183px;   */
+}
+.year {
+    font-weight: 400;
+    font-size: 15px;
+    line-height: 100%;
+    letter-spacing: -0.04em;
+    margin-top: 80px;
+    background-color: #6532F8;
+    border-radius: 200px;
+    padding: 10px 23px;
+    /* width: 75px; */
+}
+
+.grey-block {
+    margin: 0 auto;
+    margin-top: 45px;
+    width: 930px;
+    height: auto;
+    background-color: #232323;
+    border-radius: 20px;
+}
+.film-add {
+    padding-left: 83px;
+    padding-top: 86px;
+    padding-right: 83px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+}
+.input-film {
+    background-color: transparent;
+    color: #F3F6F9;
+    font-size: 30px;
+    border: none;
+    width: 411px;
+    border-bottom: 1px solid #F3F6F9; 
+    padding-left: 8px;
+}
+
+.add-button {
+    cursor: pointer;
+    border-radius: 50%;
+    border: none;
+    background-color: #6532F8;
+    padding: 16px;
+
+}
+
+.films__list {
+    list-style-type: none;
+    padding-top: 40px;
+    padding-left: 83px;
+    padding-right: 83px;
+    padding-bottom: 76px;
+    display: flex;
+    gap: 3px;
+    flex-direction: column;
+    transition: all 2s ease;
+    
+     
+    
+}
+.films__list li {
+    width: 100%;
+    height: 71px;
+    cursor: pointer;
+    font-size: 20px;
+    position: relative;
+    display: flex;
+    align-content: center;
+    background-color: #3A3939;
+    border-radius: 10px;
+    padding-left: 59px;
+    transition: all 2s ease;
+    
+}
+.films__list li::before {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    border: 1px solid;
+    left: 20px;  
+}
+.films__list li.checked {
+    color: #555;
+    text-decoration: line-through;
+}
+.films__list li.checked::before {
+    border-color: #F3F6F9;
+    background-color: #6532F8;
+    transition: all 2s ease;
+    
+}
+.films__list li.checked::after {   
+    background-color: #6532F8;
+}
+.films__list li span {
+    position: absolute; 
+    right: 20px;
+    width: 23px;
+    height: 23px;
+    background-image: url(../assets/vector-close.png);
+    background-size: contain;
+   
+}
+
+.pagination-container {
+    text-align: center;
+    padding-bottom: 75px;   
+}
+.pagination-button {
+    padding: 8px 16px;
+    margin: 0 4px;
+    border: 1px solid #ccc;
+    background-color: #f0f0f0;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.pagination-button.active {
+    background-color: #6532F8;
+    color: white;
+    border-color: #2563eb;
+}
+.pagination-button:hover {
+    background-color: #e0e0e0;
+}
+
+
+
+
+
+
